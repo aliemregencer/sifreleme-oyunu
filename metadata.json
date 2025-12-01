@@ -1,0 +1,7 @@
+{
+  "name": "Hayvan Şifreleri (Animal Codes)",
+  "description": "A fun code-breaking game for children aged 5-6 using Gemini TTS and logic puzzles.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
